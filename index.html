@@ -16,13 +16,13 @@ h3{line-height:1.2;font-size:1.05rem;margin:1em 0 .5em}li{margin:.4rem 0}code{ov
 <header>
 <p class="brand">QuickScan &amp; Craft</p>
 <h1>Privacy Policy</h1>
-<p class="meta"><strong>Last updated:</strong> November 2026<br>
+<p class="meta"><strong>Last updated:</strong> December 15, 2026<br>
 <strong>Application:</strong> QuickScan &amp; Craft (<code>com.oronyx.quickscancraft</code>)<br>
 <strong>Developer contact:</strong> <a href="mailto:saadbinhu@gmail.com">saadbinhu@gmail.com</a></p>
 </header>
 <section>
 <h2>Overview</h2>
-<p>QuickScan &amp; Craft scans, creates, and customizes QR codes and barcodes on Android. The app processes the contents of scans and generated codes on your device. We do not operate a developer server or require an app account, and we do not sell the contents of your codes. This policy describes the ads-free release, including the data handled by Google ML Kit and Google Play Billing.</p>
+<p>QuickScan &amp; Craft scans, creates, and customizes QR codes and barcodes on Android. The app processes the contents of scans and generated codes on your device. We do not operate a developer server or require an app account, and we do not sell the contents of your codes. This policy describes the ads-free release, including the data handled by Google ML Kit, Google Play Billing, and Google Play In-App Review.</p>
 </section>
 <section>
 <h2>1. On-Device QR &amp; Barcode Processing and ML Kit Telemetry</h2>
@@ -42,7 +42,7 @@ h3{line-height:1.2;font-size:1.05rem;margin:1em 0 .5em}li{margin:.4rem 0}code{ov
 <li><strong>Camera:</strong> Runs the live scanner. The app analyzes camera frames in memory and does not save or upload the live camera feed.</li>
 <li><strong>Location (optional):</strong> Used when you tap <strong>Current Location</strong> to fill in coordinates for a Location QR code. The app does not access background location. Coordinates used for the code stay on your device unless you choose to share them, for example by sharing the code.</li>
 <li><strong>Vibration:</strong> Provides scan feedback if enabled in Settings.</li>
-<li><strong>Internet and network state:</strong> Support ML Kit diagnostic reporting and Google Play Billing.</li>
+<li><strong>Internet and network state:</strong> Support ML Kit diagnostic reporting, Google Play Billing, and Google Play In-App Review.</li>
 <li><strong>Calls and messages:</strong> The app does not request permission to make calls or send SMS. When you choose to act on a scanned number, message, email address, or link, Android hands it off to an appropriate app.</li>
 </ul>
 </section>
@@ -51,7 +51,7 @@ h3{line-height:1.2;font-size:1.05rem;margin:1em 0 .5em}li{margin:.4rem 0}code{ov
 <p>Scan and creation history and saved style presets are stored in the app’s private database. This database, onboarding state, and the local Premium purchase cache are excluded from Android backup and device-to-device transfer. Settings such as theme and scan feedback, and locally stored custom logo images, may be backed up by Android if backup is enabled. Temporary export files are stored in cache directories excluded from backups.</p>
 <h3>Your retention and deletion controls</h3>
 <p>In <strong>Settings → History &amp; Privacy</strong>, turn off <strong>Save Scan &amp; Create History</strong> to stop saving new history, or use <strong>Clear History</strong> to remove existing scan and creation history. You can also delete individual history entries and saved presets. Clear History does not remove your presets, settings, temporary export files, or copies already saved or shared outside the app.</p>
-<p>Uninstalling removes the app’s private local data. It does not erase eligible Android backups, files saved outside the app, or copies already shared with other apps. Neither uninstalling nor clearing history deletes telemetry or transaction records already processed by Google.</p>
+<p>Uninstalling removes the app’s private local data. It does not erase eligible Android backups, files saved outside the app, or copies already shared with other apps. Neither uninstalling nor clearing history deletes telemetry, transaction records, or reviews already processed by Google. See the In-App Reviews section below for review deletion controls.</p>
 </section>
 <section>
 <h2>4. Advertising</h2>
@@ -62,23 +62,29 @@ h3{line-height:1.2;font-size:1.05rem;margin:1em 0 .5em}li{margin:.4rem 0}code{ov
 <p>Google Play Billing (9.1.0) processes the one-time Premium upgrade. QuickScan &amp; Craft does not receive your card number, bank account information, or billing address. The app checks purchase ownership with Google Play to unlock or restore Premium. It receives purchase tokens and order identifiers through Play Billing and caches Premium ownership status and the last order ID in private local storage to support offline access. That cache is excluded from Android backup.</p>
 </section>
 <section>
-<h2>6. Exports &amp; External Apps</h2>
+<h2>6. Google Play In-App Reviews</h2>
+<p>QuickScan &amp; Craft may occasionally invite you to rate or review the app through Google Play’s In-App Review feature. Providing a rating or written review is optional.</p>
+<p>Google Play processes submitted ratings and reviews using encrypted communications. Reviews may appear publicly on Google Play or be shared privately with the developer during closed testing. You can manage or delete your reviews through your Google Play Store account or Google Account. See <a href="https://developer.android.com/guide/playcore/in-app-review#data-safety">Google’s In-App Review data safety disclosure</a> for details.</p>
+<p>The app itself does not independently collect or store your submitted review content.</p>
+</section>
+<section>
+<h2>7. Exports &amp; External Apps</h2>
 <p>When you share an export, Android grants the receiving app temporary read access to the selected file. When you save an export, the app writes a copy to the location you choose in Android’s file picker. Clearing history or uninstalling does not remove copies saved or shared outside the app.</p>
 </section>
 <section>
-<h2>7. Data Security</h2>
-<p>ML Kit diagnostic traffic and Google Play Billing communications are encrypted in transit using HTTPS/TLS. Android’s per-app storage sandbox isolates the app’s private local files.</p>
+<h2>8. Data Security</h2>
+<p>ML Kit diagnostic traffic and Google Play Billing communications are encrypted in transit using HTTPS/TLS. Google Play also encrypts data submitted through In-App Review. Android’s per-app storage sandbox isolates the app’s private local files.</p>
 </section>
 <section>
-<h2>8. Children’s Privacy</h2>
+<h2>9. Children’s Privacy</h2>
 <p>QuickScan &amp; Craft is a general-purpose utility and is not directed to children under 13 or the applicable minimum age in your jurisdiction. We do not knowingly collect personal information from children.</p>
 </section>
 <section>
-<h2>9. Changes to This Privacy Policy</h2>
+<h2>10. Changes to This Privacy Policy</h2>
 <p>We may revise this policy when the app, its SDKs, or legal requirements change. The date at the top indicates when this policy was last updated.</p>
 </section>
 <footer>
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>For questions about this policy or the app’s privacy controls, email <a href="mailto:saadbinhu@gmail.com">saadbinhu@gmail.com</a>.</p>
 <p><a href="./terms.html">Terms of Service</a></p>
 </footer>
